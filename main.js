@@ -85,3 +85,15 @@ if (carouselNext) {
 
 showCarousel(0);
 startCarouselAutoPlay();
+const continueWatching = document.getElementById("continue-watching");
+
+if (continueWatching) {
+  continueWatching.addEventListener("click", () => {
+    if (typeof gtag === "function") {
+      gtag("event", "continue_watching_click", {
+        event_category: "engagement",
+        event_label: "A_page_to_B_page"
+      });
+    }
+  });
+}
