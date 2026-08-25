@@ -1,0 +1,488 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  overflow-x: hidden;
+
+  background:
+    radial-gradient(
+      circle at 15% 8%,
+      rgba(223, 78, 173, 0.16),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 86% 20%,
+      rgba(123, 83, 214, 0.18),
+      transparent 38%
+    ),
+    linear-gradient(
+      180deg,
+      #151021 0%,
+      #21132d 48%,
+      #171020 100%
+    );
+
+  color: #ffffff;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+body {
+  padding-bottom: 92px;
+}
+
+.topbar {
+  padding:
+    calc(env(safe-area-inset-top) + 16px)
+    16px
+    10px;
+
+  text-align: center;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.brand-jp {
+  margin-top: 3px;
+
+  color: #ff73bc;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.hero {
+  padding: 16px 18px 14px;
+}
+
+.hero-copy {
+  max-width: 420px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-label {
+  margin-bottom: 8px;
+
+  color: #ff79c6;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.hero h1 {
+  margin: 0;
+
+  font-size: 29px;
+  line-height: 1.08;
+  font-weight: 900;
+}
+
+.hero p {
+  margin: 12px auto 0;
+  max-width: 340px;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.carousel-section {
+  padding: 8px 14px 14px;
+}
+
+.carousel-track {
+  position: relative;
+
+  width: 100%;
+  height: 270px;
+
+  overflow: hidden;
+
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.34);
+}
+
+.carousel-card {
+  position: absolute;
+  inset: 0;
+
+  margin: 0;
+
+  opacity: 0;
+
+  transform: scale(1.025);
+
+  transition:
+    opacity 0.55s ease,
+    transform 1.8s ease;
+}
+
+.carousel-card.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.carousel-card img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+
+  margin-top: 10px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+
+  padding: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.dot.active {
+  width: 18px;
+
+  border-radius: 999px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff69bc,
+      #b16cff
+    );
+}
+
+.about-section {
+  padding: 8px 14px 18px;
+}
+
+.about-card {
+  padding: 18px 16px;
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(77, 38, 95, 0.82),
+      rgba(37, 22, 61, 0.88)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.about-label {
+  margin-bottom: 7px;
+
+  color: #ff75be;
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.about-card h2 {
+  margin: 0 0 9px;
+
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.about-card p {
+  margin: 0 0 8px;
+
+  color: rgba(255, 255, 255, 0.76);
+
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.continue-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  z-index: 100;
+
+  padding:
+    10px
+    14px
+    calc(env(safe-area-inset-bottom) + 10px);
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(17, 11, 28, 0.2),
+      rgba(17, 11, 28, 0.94) 28%
+    );
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.continue-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 46px;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #c94cff,
+      #ff4f9a,
+      #ff7a62
+    );
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+
+  box-shadow:
+    0 10px 28px rgba(255, 75, 164, 0.28);
+}
+
+.continue-btn:active {
+  transform: scale(0.985);
+}
+
+.continue-note {
+  margin-top: 5px;
+
+  text-align: center;
+
+  color: rgba(255, 255, 255, 0.52);
+
+  font-size: 9px;
+}
+
+@media (max-width: 430px) {
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .carousel-track {
+    height: 240px;
+  }
+
+  .about-card {
+    padding: 15px 14px;
+  }
+}
+.carousel-section {
+  padding: 8px 0 14px;
+}
+
+.carousel-track {
+  position: relative;
+
+  width: 100%;
+  height: 150px;
+
+  overflow: hidden;
+
+  border-radius: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(31, 22, 68, 0.95),
+      rgba(18, 15, 48, 0.96)
+    );
+
+  border: none;
+  box-shadow: none;
+}
+
+.carousel-card {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  width: 72px;
+  height: 96px;
+
+  margin: 0;
+
+  opacity: 0;
+
+  transform:
+    translate(-50%, -50%)
+    scale(0.82);
+
+  transition:
+    left 0.45s ease,
+    width 0.45s ease,
+    height 0.45s ease,
+    opacity 0.4s ease,
+    transform 0.45s ease;
+
+  overflow: hidden;
+
+  border-radius: 12px;
+}
+
+.carousel-card img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.carousel-card.is-active {
+  left: 50%;
+
+  width: 96px;
+  height: 122px;
+
+  opacity: 1;
+
+  transform:
+    translate(-50%, -50%)
+    scale(1);
+
+  z-index: 5;
+
+  border: 2px solid #df55be;
+
+  box-shadow:
+    0 0 18px rgba(223, 85, 190, 0.28);
+}
+
+.carousel-card.is-prev {
+  left: 25%;
+
+  opacity: 0.78;
+
+  transform:
+    translate(-50%, -50%)
+    scale(0.92);
+
+  z-index: 3;
+}
+
+.carousel-card.is-next {
+  left: 75%;
+
+  opacity: 0.78;
+
+  transform:
+    translate(-50%, -50%)
+    scale(0.92);
+
+  z-index: 3;
+}
+
+.carousel-card.is-far-prev {
+  left: 7%;
+
+  width: 54px;
+  height: 72px;
+
+  opacity: 0.42;
+
+  transform:
+    translate(-50%, -50%)
+    scale(0.86);
+
+  z-index: 1;
+}
+
+.carousel-card.is-far-next {
+  left: 93%;
+
+  width: 54px;
+  height: 72px;
+
+  opacity: 0.42;
+
+  transform:
+    translate(-50%, -50%)
+    scale(0.86);
+
+  z-index: 1;
+}
+
+.carousel-dots {
+  display: none;
+}
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 20;
+
+  width: 36px;
+  height: 36px;
+
+  border: none;
+  border-radius: 50%;
+
+  transform: translateY(-50%);
+
+  background: rgba(26, 19, 49, 0.82);
+  color: #ffffff;
+
+  font-size: 28px;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+.carousel-prev {
+  left: 10px;
+}
+
+.carousel-next {
+  right: 10px;
+}
+
+.carousel-arrow:active {
+  transform:
+    translateY(-50%)
+    scale(0.94);
+}
