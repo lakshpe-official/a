@@ -8,25 +8,24 @@ body {
   min-height: 100%;
   overflow-x: hidden;
 
-  background:
-    radial-gradient(
-      circle at 15% 8%,
-      rgba(223, 78, 173, 0.16),
-      transparent 34%
-    ),
-    radial-gradient(
-      circle at 86% 20%,
-      rgba(123, 83, 214, 0.18),
-      transparent 38%
-    ),
-    linear-gradient(
-      180deg,
-      #151021 0%,
-      #21132d 48%,
-      #171020 100%
-    );
-
-  color: #ffffff;
+background:
+  radial-gradient(
+    circle at 18% 8%,
+    rgba(255, 190, 220, 0.55),
+    transparent 36%
+  ),
+  radial-gradient(
+    circle at 82% 18%,
+    rgba(213, 188, 238, 0.35),
+    transparent 42%
+  ),
+  linear-gradient(
+    180deg,
+    #f7d7e8 0%,
+    #efd3ea 45%,
+    #f8e5ef 100%
+  );
+color: #4b2b59;
 
   font-family:
     Arial,
@@ -78,7 +77,7 @@ body {
 
   color: #ff79c6;
 
-  font-size: 10px;
+  font-size: 9px;
   font-weight: 800;
   letter-spacing: 0.12em;
 }
@@ -86,19 +85,28 @@ body {
 .hero h1 {
   margin: 0;
 
+font-size: 24px;
+line-height: 1.12;
+  font-weight: 900;
+}.hero h1 {
+  margin: 0;
+
   font-size: 29px;
   line-height: 1.08;
   font-weight: 900;
+
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(110, 55, 110, 0.22);
 }
 
 .hero p {
   margin: 12px auto 0;
   max-width: 340px;
 
-  color: rgba(255, 255, 255, 0.72);
+color: rgba(77, 43, 89, 0.88);
 
-  font-size: 12px;
-  line-height: 1.6;
+font-size: 11px;
+line-height: 1.45;
 }
 
 .carousel-section {
@@ -194,14 +202,15 @@ body {
 
   border-radius: 18px;
 
-  background:
-    linear-gradient(
-      145deg,
-      rgba(77, 38, 95, 0.82),
-      rgba(37, 22, 61, 0.88)
-    );
+background:
+  linear-gradient(
+    145deg,
+    rgba(255, 247, 252, 0.88),
+    rgba(244, 221, 239, 0.90)
+  );
 
-  border: 1px solid rgba(255, 255, 255, 0.1);
+border: 1px solid rgba(255, 255, 255, 0.72);
+box-shadow: 0 10px 30px rgba(182, 111, 163, 0.12);
 }
 
 .about-label {
@@ -217,17 +226,18 @@ body {
 .about-card h2 {
   margin: 0 0 9px;
 
-  font-size: 18px;
-  line-height: 1.25;
+font-size: 16px;
+line-height: 1.2;
+  color: #4a285f;
 }
 
 .about-card p {
-  margin: 0 0 8px;
+  margin: 0 0 6px;
 
-  color: rgba(255, 255, 255, 0.76);
+color: rgba(75, 43, 89, 0.88);
 
-  font-size: 11px;
-  line-height: 1.55;
+  font-size: 10px;
+  line-height: 1.4;
 }
 
 .continue-bar {
@@ -264,13 +274,13 @@ body {
 
   border-radius: 14px;
 
-  background:
-    linear-gradient(
-      135deg,
-      #c94cff,
-      #ff4f9a,
-      #ff7a62
-    );
+background:
+  linear-gradient(
+    135deg,
+    #d85adf,
+    #f267a9,
+    #f78b92
+  );
 
   color: #ffffff;
 
@@ -281,7 +291,7 @@ body {
   letter-spacing: 0.08em;
 
   box-shadow:
-    0 10px 28px rgba(255, 75, 164, 0.28);
+0 10px 24px rgba(225, 95, 163, 0.20);
 }
 
 .continue-btn:active {
@@ -300,7 +310,7 @@ body {
 
 @media (max-width: 430px) {
   .hero h1 {
-    font-size: 27px;
+    font-size: 24px;
   }
 
   .carousel-track {
@@ -325,12 +335,12 @@ body {
 
   border-radius: 0;
 
-  background:
-    linear-gradient(
-      180deg,
-      rgba(31, 22, 68, 0.95),
-      rgba(18, 15, 48, 0.96)
-    );
+background:
+  linear-gradient(
+    180deg,
+    rgba(198, 168, 219, 0.72),
+    rgba(232, 190, 218, 0.78)
+  );
 
   border: none;
   box-shadow: none;
@@ -485,4 +495,31 @@ body {
   transform:
     translateY(-50%)
     scale(0.94);
+}
+.hero {
+  position: relative;
+}
+
+.hero::before,
+.hero::after {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.35;
+  font-size: 18px;
+}
+
+.hero::before {
+  content: "✿";
+  top: 10px;
+  left: 18px;
+  color: #ff8fc4;
+  transform: rotate(-12deg);
+}
+
+.hero::after {
+  content: "❀";
+  top: 38px;
+  right: 24px;
+  color: #dba6ea;
+  transform: rotate(14deg);
 }
